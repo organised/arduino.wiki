@@ -1,4 +1,4 @@
-/* 4-Way Button:  Click, Double-Click, Press+Hold, and Press+Long-Hold Test Sketch
+<pre><code>/* 4-Way Button:  Click, Double-Click, Press+Hold, and Press+Long-Hold Test Sketch
 
 By Jeff Saltzman
 Oct. 13, 2009
@@ -153,3 +153,4 @@ int checkButton() {
    buttonLast = buttonVal;
    return event;
 }
+</code></pre>
